@@ -1,5 +1,5 @@
 # OpenOS 🌐
-The Agentic Operating System: LLM as CPU, Agents as Processes.
+The Open Source Agentic Operating System: LLM as CPU, Agents as Processes.
 
 ## 🧩 The Vision
 Traditional operating systems were designed to manage hardware for humans. OpenOS is designed to manage intelligence for agents.
