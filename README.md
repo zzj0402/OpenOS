@@ -27,3 +27,14 @@ OpenOS isn't just about efficiency; it's about connection.
 Giraffe Protocol: An optional middleware that translates "Jackal" (aggressive/judgmental) agent outputs into "Giraffe" (needs/observations-based) language for better multi-agent cooperation.
 
 Conflict Resolution: Built-in mediation logic for when two agents have competing resource requirements or conflicting goals.
+
+## 🚀 Running with Docker
+OpenOS is designed to run gracefully on top of the Linux kernel. To run the C prototype simulation using Docker, execute the following commands in the root of the repository:
+
+```bash
+# Build the Docker image
+docker build -t openos .
+
+# Run the OpenOS simulation
+docker run --rm openos
+```
